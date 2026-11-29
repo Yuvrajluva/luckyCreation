@@ -98,11 +98,11 @@ var SITE = {
     { id: "IMG_3605", title: "Sparkles, Sound & Celebrations 🎆" },
     { id: "IMG_7957", title: "Night Is Young, So Are We ✨" },
     { id: "video01_mp4_compress", title: "Finding Peace in Worship and Prayer" },
-    { id: "IMG_1035.mp4" , title: "Quiet Moments Before the Lights" },
-    { id: "IMG_1034.mp4" , title: "Lights, Music, Family" },
-    { id: "IMG_1036.mp4" , title: "The Moment They Met: Varmala" },
-    { id: "IMG_1033.mp4" , title: "Beats, Footwork & Fire" },
-    { id: "IMG_0370.mp4" , title: "Colors of Union: Wedding Aesthetics" }
+    { id: "IMG_1035" , title: "Quiet Moments Before the Lights" },
+    { id: "IMG_1034" , title: "Lights, Music, Family" },
+    { id: "IMG_1036" , title: "The Moment They Met: Varmala" },
+    { id: "IMG_1033" , title: "Beats, Footwork & Fire" },
+    { id: "IMG_0370" , title: "Colors of Union: Wedding Aesthetics" }
     // { id: "IMG_0952.mp4" , title: "Quiet Moments Before the Lights" },
     // { id: "video01_mp4_compress", title: "Finding Peace in Worship and Prayer" },
     // { id: "video02_mp4_compress", title: "Welcome to Our New Space ✨" },
