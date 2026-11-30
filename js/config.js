@@ -102,8 +102,8 @@ var SITE = {
     { id: "IMG_1034" , title: "Lights, Music, Family" },
     { id: "IMG_1036" , title: "The Moment They Met: Varmala" },
     { id: "IMG_1033" , title: "Beats, Footwork & Fire" },
-    { id: "IMG_0370" , title: "Colors of Union: Wedding Aesthetics" }
-    // { id: "IMG_0952.mp4" , title: "Quiet Moments Before the Lights" },
+    { id: "IMG_0370" , title: "Colors of Union: Wedding Aesthetics" },
+    { id: "IMG_09521" , title: "A Love Written by God" }
     // { id: "video01_mp4_compress", title: "Finding Peace in Worship and Prayer" },
     // { id: "video02_mp4_compress", title: "Welcome to Our New Space ✨" },
     // { id: "video03_mp4_compress", title: "Worshipping God: My Daily Spiritual Routine" },
